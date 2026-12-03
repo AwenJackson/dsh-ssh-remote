@@ -107,11 +107,7 @@ List saved connections and the current selection:
 
 ## Installation
 
-Install from the DSH plugin market (search for **SSH Remote**), or install the packaged release directly:
-
-```powershell
-dsh plugin add https://github.com/AwenJackson/dsh-ssh-remote/releases/latest/download/dsh-ssh-remote.tgz
-```
+Install from the DSH plugin market (search for **SSH Remote**). Alternatively, download `dsh-ssh-remote.tgz` from the [latest release](https://github.com/AwenJackson/dsh-ssh-remote/releases/latest) and add it through your DSH profile's plugin installer (a `file:` bundle spec). The asset name carries no version number on purpose, so the market's `tarball:` URL keeps resolving after every release.
 
 The plugin is host-side plus a web client bundle; no build step and no extra local tooling are required. `ssh2` is installed automatically as a dependency.
 

@@ -16,11 +16,7 @@ DeepSeek Harness 的 SSH 远程连接插件。在「设置 → 远程连接」�
 
 ## 安装
 
-从 DSH 插件市场安装（搜索 **SSH Remote**），或直接安装打包好的 Release：
-
-```powershell
-dsh plugin add https://github.com/AwenJackson/dsh-ssh-remote/releases/latest/download/dsh-ssh-remote.tgz
-```
+从 DSH 插件市场安装（搜索 **SSH Remote**）。也可以从[最新 Release](https://github.com/AwenJackson/dsh-ssh-remote/releases/latest)下载 `dsh-ssh-remote.tgz`，通过 DSH profile 的插件安装器作为 `file:` bundle spec 添加。Release 资源名不带版本号，市场里的 `tarball:` 地址在每次发版后仍能解析。
 
 插件由 Host 部分和 Web 客户端包组成，不需要本地构建；`ssh2` 会作为依赖自动安装。
 
