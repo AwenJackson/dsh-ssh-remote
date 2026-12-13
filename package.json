@@ -1,6 +1,6 @@
 {
   "name": "dsh-ssh-remote",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "SSH remote connection manager for DeepSeek Harness: a settings page for saved servers, explicit per-session server selection, and automatic reconnect for long-lived SSH sessions.",
   "type": "module",
   "main": "index.js",
@@ -29,10 +29,10 @@
     "prepublishOnly": "node scripts/check-package.mjs --strict"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-client-connection": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
-    "@deepseek-ai/dsh-client-locale": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
-    "@deepseek-ai/dsh-client-ui-renderer": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
-    "@deepseek-ai/dsh-cordis-client-runner": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+    "@deepseek-ai/dsh-client-connection": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+    "@deepseek-ai/dsh-client-locale": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-renderer": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+    "@deepseek-ai/dsh-cordis-client-runner": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
     "react": "*"
   },
   "peerDependenciesMeta": {
@@ -70,11 +70,12 @@
       ]
     },
     "compatibility": {
-      "dsh": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0",
+      "dsh": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
       "dshReleases": {
         "0.2.2-rc.1": "compatible",
         "0.2.2-rc.2": "compatible",
-        "0.2.2-rc.3": "compatible"
+        "0.2.2-rc.3": "compatible",
+        "0.3.0-rc.1": "compatible"
       }
     }
   },
@@ -100,7 +101,7 @@
   "license": "MIT",
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+    "dsh": ">=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
   },
   "os": [
     "darwin",

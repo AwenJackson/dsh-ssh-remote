@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.2 - 2026-12-14
+
+- Declares DeepSeek Harness 0.3.x support. `engines.dsh` and `dsh.compatibility.dsh` now accept
+  `>=0.2.2-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0`, so the plugin loads on DSH `0.3.0-rc.1` instead of being held back by the host
+  compatibility gate.
+- Every `@deepseek-ai/dsh-*` peer range uses the same union, and `dsh.compatibility.dshReleases`
+  records `0.3.0-rc.1` as exercised.
+- No runtime, tool, or UI changes.
+
 ## 0.1.1 - 2026-12-03
 
 - First public release.
